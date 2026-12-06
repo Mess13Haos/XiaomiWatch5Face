@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WatchFaceInfo>
+    <Preview value="@drawable/preview" />
+    <Category value="@string/watch_face_category" />
+    <MultipleInstancesAllowed value="false" />
+    <Editable value="false" />
+</WatchFaceInfo>

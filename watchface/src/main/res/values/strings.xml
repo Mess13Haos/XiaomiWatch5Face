@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Only the watch face name and category live here.
+
+        All *data* shown on the dial (day name, weather condition,
+        temperature unit) comes from system data sources, which the
+        platform already returns in the device language. No manual
+        translations are added on purpose, so there is nothing to
+        localise and no risk of the dial disagreeing with the UI
+        language of the watch.
+    -->
+    <string name="watch_face_name">Xiaomi Watch 5 Info</string>
+    <string name="watch_face_category">General</string>
+</resources>

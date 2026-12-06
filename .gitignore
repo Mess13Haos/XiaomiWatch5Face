@@ -1,0 +1,13 @@
+keystore.properties
+*.jks
+*.keystore
+local.properties
+build/
+.gradle/
+__pycache__/
+*.pyc
+.idea/
+*.iml
+.kotlin/
+captures/
+.DS_Store
