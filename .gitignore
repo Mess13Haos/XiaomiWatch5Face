@@ -11,3 +11,8 @@ __pycache__/
 .kotlin/
 captures/
 .DS_Store
+
+# local verification material: device screenshots and the official
+# Watch Face Format schemas. Kept on disk for reference only, not
+# published with the source.
+docs/
